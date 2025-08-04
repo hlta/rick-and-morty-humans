@@ -1,0 +1,48 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CharacterProfile > matches snapshot 1`] = `
+<div>
+  <div
+    class="mt-4"
+  >
+    <img
+      alt="Rick Sanchez"
+      class="w-40 h-40 rounded shadow-md mb-4"
+      src="https://example.com/rick.jpg"
+    />
+    <h2
+      class="text-xl font-bold"
+    >
+      Rick Sanchez
+    </h2>
+    <p>
+      <strong>
+        Status:
+      </strong>
+       
+      Alive
+    </p>
+    <p>
+      <strong>
+        Origin:
+      </strong>
+       
+      Earth
+    </p>
+    <p>
+      <strong>
+        Location:
+      </strong>
+       
+      Citadel of Ricks
+    </p>
+    <p>
+      <strong>
+        Created:
+      </strong>
+       
+      1/1/2023
+    </p>
+  </div>
+</div>
+`;
